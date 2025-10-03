@@ -1,0 +1,10 @@
+[
+    {
+        "type": "Book",
+        "title": "python",
+        "author": "W3",
+        "genre": "programming",
+        "pages": 500,
+        "date_added": "2025-09-18T20:48:17.085640"
+    }
+]
